@@ -190,12 +190,6 @@ http://localhost:3001/orders
 
 ---
 
-### 4. Wrong URL
-
-❌ `//orders`
-✅ `/orders`
-
----
 
 ## 🔐 Security Notes
 
